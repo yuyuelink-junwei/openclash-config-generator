@@ -1,0 +1,7 @@
+name = "openclash-subscription-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-12-07"
+[vars]
+ALLOWED_HOSTS = "subscription.example.com"
+ALLOWED_ORIGINS = "https://your-github-name.github.io"
+MAX_BODY_SIZE = "5242880"
